@@ -1,0 +1,662 @@
+
+    @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+    
+    :root {
+        --primary: <?= $data['primary_color'] ?? '#6366f1' ?>;
+        --secondary: <?= $data['secondary_color'] ?? '#8b5cf6' ?>;
+        --accent: <?= $data['accent_color'] ?? '#a855f7' ?>;
+    }
+    
+    .tmpl-ai-modern {
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        background: #000;
+        color: #fff;
+        margin: 0;
+        padding: 0;
+    }
+    
+    .tmpl-ai-modern * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
+    
+    .tmpl-ai-modern a {
+        color: inherit;
+        text-decoration: none;
+    }
+    
+    /* Navigation */
+    .tmpl-ai-modern .nav {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        padding: 1rem 5%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background: rgba(0, 0, 0, 0.85);
+        backdrop-filter: blur(20px);
+        z-index: 1000;
+        border-bottom: 1px solid rgba(99, 102, 241, 0.2);
+    }
+    
+    .tmpl-ai-modern .nav-container {
+        max-width: 1400px;
+        width: 100%;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    
+    .tmpl-ai-modern .nav-logo {
+        font-size: 1.5rem;
+        font-weight: 800;
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+    }
+    
+    .tmpl-ai-modern .nav-logo img {
+        height: 32px;
+        border-radius: 8px;
+    }
+    
+    .tmpl-ai-modern .logo-glow {
+        background: linear-gradient(135deg, #6366f1, #a855f7, #6366f1);
+        background-size: 200% 200%;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        animation: glow 3s ease-in-out infinite;
+    }
+    
+    @keyframes glow {
+        0%, 100% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+    }
+    
+    .tmpl-ai-modern .nav-links {
+        display: flex;
+        gap: 2.5rem;
+    }
+    
+    .tmpl-ai-modern .nav-links a {
+        font-size: 0.9rem;
+        color: #9ca3af;
+        font-weight: 500;
+        transition: all 0.3s;
+        position: relative;
+    }
+    
+    .tmpl-ai-modern .nav-links a::before {
+        content: '';
+        position: absolute;
+        bottom: -4px;
+        left: 0;
+        width: 0;
+        height: 2px;
+        background: linear-gradient(90deg, #6366f1, #a855f7);
+        transition: width 0.3s;
+    }
+    
+    .tmpl-ai-modern .nav-links a:hover {
+        color: #fff;
+    }
+    
+    .tmpl-ai-modern .nav-links a:hover::before {
+        width: 100%;
+    }
+    
+    .tmpl-ai-modern .nav-actions {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+    }
+    
+    .tmpl-ai-modern .btn-nav {
+        padding: 0.6rem 1.5rem;
+        background: linear-gradient(135deg, #6366f1, #8b5cf6);
+        color: #fff;
+        font-weight: 600;
+        font-size: 0.875rem;
+        border-radius: 8px;
+        transition: all 0.3s;
+    }
+    
+    .tmpl-ai-modern .btn-nav:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 20px -5px rgba(99, 102, 241, 0.5);
+    }
+    
+    /* Hero Section */
+    .tmpl-ai-modern .hero {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 120px 5%;
+        position: relative;
+        overflow: hidden;
+    }
+    
+    .tmpl-ai-modern .hero-bg {
+        position: absolute;
+        inset: 0;
+        background: url('{{hero_background}}') center/cover no-repeat;
+        opacity: 0.3;
+    }
+    
+    .tmpl-ai-modern .hero-gradient {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(180deg, rgba(0,0,0,0.5) 0%, rgba(0,0,0,0.9) 100%);
+    }
+    
+    .tmpl-ai-modern .hero-content {
+        position: relative;
+        z-index: 1;
+        text-align: center;
+        max-width: 900px;
+    }
+    
+    .tmpl-ai-modern .hero-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        padding: 0.5rem 1rem;
+        background: rgba(99, 102, 241, 0.1);
+        border: 1px solid rgba(99, 102, 241, 0.3);
+        border-radius: 100px;
+        font-size: 0.75rem;
+        font-weight: 600;
+        color: var(--primary);
+        margin-bottom: 2rem;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+    }
+    
+    .tmpl-ai-modern .hero h1 {
+        font-size: clamp(3rem, 8vw, 5.5rem);
+        font-weight: 800;
+        line-height: 1.1;
+        margin-bottom: 1.5rem;
+        background: linear-gradient(135deg, #fff 0%, #666 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+    
+    .tmpl-ai-modern .hero .subtitle {
+        font-size: 1.25rem;
+        color: #888;
+        max-width: 600px;
+        margin: 0 auto 3rem;
+        line-height: 1.8;
+    }
+    
+    .tmpl-ai-modern .hero-buttons {
+        display: flex;
+        gap: 1rem;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    
+    .tmpl-ai-modern .btn-primary {
+        padding: 1rem 2rem;
+        background: var(--primary);
+        color: #fff;
+        font-weight: 600;
+        border-radius: 12px;
+        transition: all 0.3s;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+    }
+    
+    .tmpl-ai-modern .btn-primary:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 30px -10px var(--primary);
+    }
+    
+    .tmpl-ai-modern .btn-secondary {
+        padding: 1rem 2rem;
+        background: transparent;
+        color: #fff;
+        font-weight: 600;
+        border-radius: 12px;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        transition: all 0.3s;
+    }
+    
+    .tmpl-ai-modern .btn-secondary:hover {
+        background: rgba(255, 255, 255, 0.05);
+        border-color: rgba(255, 255, 255, 0.4);
+    }
+    
+    /* About Section */
+    .tmpl-ai-modern .about {
+        padding: 120px 5%;
+        background: #050505;
+    }
+    
+    .tmpl-ai-modern .about-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 80px;
+        max-width: 1400px;
+        margin: 0 auto;
+        align-items: center;
+    }
+    
+    .tmpl-ai-modern .about-image img {
+        width: 100%;
+        height: 500px;
+        object-fit: cover;
+        border-radius: 24px;
+    }
+    
+    .tmpl-ai-modern .about-content .section-label {
+        font-size: 0.75rem;
+        text-transform: uppercase;
+        letter-spacing: 0.2em;
+        color: var(--primary);
+        margin-bottom: 1rem;
+        font-weight: 700;
+    }
+    
+    .tmpl-ai-modern .about-content h2 {
+        font-size: 3rem;
+        font-weight: 700;
+        margin-bottom: 1.5rem;
+        line-height: 1.2;
+    }
+    
+    .tmpl-ai-modern .about-content p {
+        color: #888;
+        line-height: 1.8;
+        margin-bottom: 1.5rem;
+        font-size: 1.05rem;
+    }
+    
+    .tmpl-ai-modern .stats-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2rem;
+        margin-top: 3rem;
+    }
+    
+    .tmpl-ai-modern .stat-item {
+        text-align: center;
+        padding: 1.5rem;
+        background: rgba(255, 255, 255, 0.02);
+        border-radius: 16px;
+        border: 1px solid rgba(255, 255, 255, 0.05);
+    }
+    
+    .tmpl-ai-modern .stat-number {
+        font-size: 2.5rem;
+        font-weight: 800;
+        color: var(--primary);
+        margin-bottom: 0.5rem;
+    }
+    
+    .tmpl-ai-modern .stat-label {
+        font-size: 0.875rem;
+        color: #666;
+        font-weight: 500;
+    }
+    
+    /* Services Section */
+    .tmpl-ai-modern .services {
+        padding: 120px 5%;
+        background: #000;
+    }
+    
+    .tmpl-ai-modern .services .section-header {
+        text-align: center;
+        max-width: 600px;
+        margin: 0 auto 4rem;
+    }
+    
+    .tmpl-ai-modern .services-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 2rem;
+        max-width: 1400px;
+        margin: 0 auto;
+    }
+    
+    .tmpl-ai-modern .service-card {
+        padding: 2.5rem;
+        background: rgba(255, 255, 255, 0.02);
+        border: 1px solid rgba(255, 255, 255, 0.05);
+        border-radius: 24px;
+        transition: all 0.3s;
+    }
+    
+    .tmpl-ai-modern .service-card:hover {
+        background: rgba(255, 255, 255, 0.04);
+        border-color: rgba(99, 102, 241, 0.3);
+        transform: translateY(-4px);
+    }
+    
+    .tmpl-ai-modern .service-icon {
+        width: 60px;
+        height: 60px;
+        background: linear-gradient(135deg, var(--primary), var(--secondary));
+        border-radius: 16px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 1.5rem;
+    }
+    
+    .tmpl-ai-modern .service-icon i {
+        width: 28px;
+        height: 28px;
+        color: #fff;
+    }
+    
+    .tmpl-ai-modern .service-card h3 {
+        font-size: 1.25rem;
+        font-weight: 700;
+        margin-bottom: 1rem;
+    }
+    
+    .tmpl-ai-modern .service-card p {
+        color: #666;
+        line-height: 1.7;
+        font-size: 0.95rem;
+    }
+    
+    /* Projects Section */
+    .tmpl-ai-modern .projects {
+        padding: 120px 5%;
+        background: #050505;
+    }
+    
+    .tmpl-ai-modern .projects-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+        gap: 2.5rem;
+        max-width: 1400px;
+        margin: 0 auto;
+    }
+    
+    .tmpl-ai-modern .project-card {
+        border-radius: 24px;
+        overflow: hidden;
+        background: rgba(255, 255, 255, 0.02);
+        border: 1px solid rgba(255, 255, 255, 0.05);
+        transition: all 0.4s;
+    }
+    
+    .tmpl-ai-modern .project-card:hover {
+        transform: translateY(-8px);
+        border-color: rgba(99, 102, 241, 0.3);
+    }
+    
+    .tmpl-ai-modern .project-card img {
+        width: 100%;
+        height: 280px;
+        object-fit: cover;
+        transition: transform 0.5s;
+    }
+    
+    .tmpl-ai-modern .project-card:hover img {
+        transform: scale(1.05);
+    }
+    
+    .tmpl-ai-modern .project-info {
+        padding: 2rem;
+    }
+    
+    .tmpl-ai-modern .project-category {
+        font-size: 0.75rem;
+        text-transform: uppercase;
+        letter-spacing: 0.15em;
+        color: var(--primary);
+        font-weight: 600;
+        margin-bottom: 0.5rem;
+    }
+    
+    .tmpl-ai-modern .project-card h3 {
+        font-size: 1.5rem;
+        font-weight: 700;
+        margin-bottom: 0.75rem;
+    }
+    
+    .tmpl-ai-modern .project-card p {
+        color: #666;
+        font-size: 0.95rem;
+        line-height: 1.6;
+    }
+    
+    .tmpl-ai-modern .project-tech {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        margin-top: 1.25rem;
+    }
+    
+    .tmpl-ai-modern .tech-tag {
+        padding: 0.4rem 0.8rem;
+        background: rgba(99, 102, 241, 0.1);
+        border-radius: 20px;
+        font-size: 0.75rem;
+        color: var(--primary);
+        font-weight: 500;
+    }
+    
+    /* Contact Section */
+    .tmpl-ai-modern .contact {
+        padding: 120px 5%;
+        background: linear-gradient(180deg, #000 0%, #0a0a0a 100%);
+        text-align: center;
+    }
+    
+    .tmpl-ai-modern .contact-content {
+        max-width: 700px;
+        margin: 0 auto;
+    }
+    
+    .tmpl-ai-modern .contact h2 {
+        font-size: 3.5rem;
+        font-weight: 800;
+        margin-bottom: 1rem;
+        background: linear-gradient(135deg, #fff, #666);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+    
+    .tmpl-ai-modern .contact p {
+        color: #666;
+        font-size: 1.125rem;
+        margin-bottom: 3rem;
+        line-height: 1.8;
+    }
+    
+    .tmpl-ai-modern .contact-email {
+        font-size: 1.5rem;
+        color: var(--primary);
+        font-weight: 600;
+        border-bottom: 2px solid var(--primary);
+        padding-bottom: 4px;
+        transition: all 0.3s;
+    }
+    
+    .tmpl-ai-modern .contact-email:hover {
+        color: #fff;
+        border-color: #fff;
+    }
+    
+    .tmpl-ai-modern .social-links {
+        display: flex;
+        justify-content: center;
+        gap: 1.5rem;
+        margin-top: 3rem;
+    }
+    
+    .tmpl-ai-modern .social-links a {
+        width: 50px;
+        height: 50px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.02);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        color: #888;
+        transition: all 0.3s;
+    }
+    
+    .tmpl-ai-modern .social-links a:hover {
+        background: var(--primary);
+        border-color: var(--primary);
+        color: #fff;
+        transform: translateY(-4px);
+    }
+    
+    /* Footer */
+    .tmpl-ai-modern footer {
+        padding: 0;
+        border-top: 1px solid rgba(255, 255, 255, 0.05);
+        background: #050507;
+        position: relative;
+        overflow: hidden;
+    }
+    
+    .tmpl-ai-modern .footer-glow {
+        position: absolute;
+        top: 0;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 600px;
+        height: 200px;
+        background: radial-gradient(ellipse, rgba(99, 102, 241, 0.15) 0%, transparent 70%);
+        pointer-events: none;
+    }
+    
+    .tmpl-ai-modern .footer-container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 80px 5% 40px;
+        display: grid;
+        grid-template-columns: 1.2fr 1fr;
+        gap: 60px;
+        position: relative;
+        z-index: 1;
+    }
+    
+    .tmpl-ai-modern .footer-logo {
+        font-size: 1.5rem;
+        font-weight: 800;
+        margin-bottom: 1rem;
+        display: inline-block;
+    }
+    
+    .tmpl-ai-modern .footer-tagline {
+        color: #6b7280;
+        margin-bottom: 1.5rem;
+        font-size: 0.95rem;
+        line-height: 1.6;
+    }
+    
+    .tmpl-ai-modern .footer-social {
+        display: flex;
+        gap: 1rem;
+    }
+    
+    .tmpl-ai-modern .footer-social a {
+        width: 40px;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 10px;
+        color: #9ca3af;
+        transition: all 0.3s;
+    }
+    
+    .tmpl-ai-modern .footer-social a:hover {
+        background: linear-gradient(135deg, #6366f1, #8b5cf6);
+        border-color: transparent;
+        color: #fff;
+        transform: translateY(-3px);
+    }
+    
+    .tmpl-ai-modern .footer-links {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 2rem;
+    }
+    
+    .tmpl-ai-modern .footer-col h4 {
+        font-size: 0.75rem;
+        text-transform: uppercase;
+        letter-spacing: 0.15em;
+        color: #6b7280;
+        margin-bottom: 1.25rem;
+        font-weight: 600;
+    }
+    
+    .tmpl-ai-modern .footer-col a {
+        display: block;
+        color: #9ca3af;
+        font-size: 0.9rem;
+        margin-bottom: 0.75rem;
+        transition: color 0.3s;
+    }
+    
+    .tmpl-ai-modern .footer-col a:hover {
+        color: #fff;
+    }
+    
+    .tmpl-ai-modern .footer-bottom {
+        border-top: 1px solid rgba(255, 255, 255, 0.05);
+        padding: 25px 5%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    
+    .tmpl-ai-modern .footer-bottom p {
+        color: #4b5563;
+        font-size: 0.875rem;
+    }
+    
+    .tmpl-ai-modern .footer-credit {
+        background: linear-gradient(90deg, #6366f1, #a855f7);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        font-weight: 600;
+    }
+    
+    /* Responsive */
+    @media (max-width: 968px) {
+        .tmpl-ai-modern .about-grid {
+            grid-template-columns: 1fr;
+            gap: 3rem;
+        }
+        
+        .tmpl-ai-modern .projects-grid {
+            grid-template-columns: 1fr;
+        }
+        
+        .tmpl-ai-modern .nav-links {
+            display: none;
+        }
+    }
+    
+    @media (max-width: 640px) {
+        .tmpl-ai-modern .hero h1 {
+            font-size: 2.5rem;
+        }
+        
+        .tmpl-ai-modern .stats-grid {
+            grid-template-columns: 1fr;
+        }
+    }

@@ -1,0 +1,62 @@
+
+    @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:wght@300;400;500&display=swap');
+    :root { --red: #e63946; --blue: #1d3557; --yellow: #f1c40f; --black: #000; }
+    .tmpl-bauhaus { font-family: 'Roboto', sans-serif; margin: 0; padding: 0; background: #f5f5f0; color: var(--black); overflow-x: hidden; }
+    .tmpl-bauhaus * { box-sizing: border-box; }
+    .tmpl-bauhaus a { color: inherit; text-decoration: none; }
+    .tmpl-bauhaus .nav { position: fixed; top: 0; left: 0; right: 0; padding: 1.5rem 3rem; display: flex; justify-content: space-between; align-items: center; z-index: 100; background: transparent; }
+    .tmpl-bauhaus .nav-logo { font-family: 'Bebas Neue', sans-serif; font-size: 2rem; }
+    .tmpl-bauhaus .nav-links { display: flex; }
+    .tmpl-bauhaus .nav-links a { padding: 0.5rem 1.5rem; font-size: 0.8rem; font-weight: 500; text-transform: uppercase; letter-spacing: 0.1em; }
+    .tmpl-bauhaus .nav-links a:hover { background: var(--yellow); }
+    .tmpl-bauhaus .hero-bauhaus { min-height: 100vh; display: grid; grid-template-columns: 1fr 1fr; position: relative; }
+    .tmpl-bauhaus .hero-geo { position: absolute; }
+    .tmpl-bauhaus .geo-circle { width: 300px; height: 300px; background: var(--red); border-radius: 50%; top: 15%; right: 35%; }
+    .tmpl-bauhaus .geo-triangle { width: 0; height: 0; border-left: 100px solid transparent; border-right: 100px solid transparent; border-bottom: 170px solid var(--yellow); bottom: 20%; left: 45%; }
+    .tmpl-bauhaus .geo-rect { width: 150px; height: 150px; background: var(--blue); top: 60%; left: 5%; }
+    .tmpl-bauhaus .hero-left { padding: 8rem 4rem; display: flex; flex-direction: column; justify-content: center; position: relative; z-index: 1; }
+    .tmpl-bauhaus .hero-left h1 { font-family: 'Bebas Neue', sans-serif; font-size: 8rem; line-height: 0.9; margin-bottom: 2rem; }
+    .tmpl-bauhaus .hero-left p { font-size: 1.1rem; line-height: 1.8; max-width: 400px; font-weight: 300; }
+    .tmpl-bauhaus .hero-right { display: flex; align-items: center; justify-content: center; position: relative; z-index: 1; }
+    .tmpl-bauhaus .hero-image { position: relative; }
+    .tmpl-bauhaus .hero-image img { width: 400px; height: 500px; object-fit: cover; }
+    .tmpl-bauhaus .hero-image::before { content: ''; position: absolute; width: 100%; height: 100%; background: var(--yellow); top: -20px; left: -20px; z-index: -1; }
+    .tmpl-bauhaus .work-bauhaus { padding: 8rem 4rem; background: var(--blue); color: #fff; position: relative; }
+    .tmpl-bauhaus .work-bauhaus::before { content: ''; position: absolute; width: 200px; height: 200px; background: var(--yellow); border-radius: 50%; top: 4rem; right: 4rem; }
+    .tmpl-bauhaus .section-title { font-family: 'Bebas Neue', sans-serif; font-size: 5rem; margin-bottom: 4rem; position: relative; z-index: 1; }
+    .tmpl-bauhaus .work-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; position: relative; z-index: 1; }
+    .tmpl-bauhaus .work-card { background: #fff; color: var(--black); }
+    .tmpl-bauhaus .work-card img { width: 100%; height: 200px; object-fit: cover; }
+    .tmpl-bauhaus .work-card-info { padding: 1.5rem; }
+    .tmpl-bauhaus .work-card h3 { font-family: 'Bebas Neue', sans-serif; font-size: 1.5rem; margin-bottom: 0.5rem; }
+    .tmpl-bauhaus .work-card p { font-size: 0.85rem; color: #666; font-weight: 300; }
+    .tmpl-bauhaus .work-card:nth-child(1) .work-card-info { border-top: 8px solid var(--red); }
+    .tmpl-bauhaus .work-card:nth-child(2) .work-card-info { border-top: 8px solid var(--yellow); }
+    .tmpl-bauhaus .work-card:nth-child(3) .work-card-info { border-top: 8px solid var(--blue); }
+    .tmpl-bauhaus .about-bauhaus { padding: 8rem 4rem; display: grid; grid-template-columns: 400px 1fr; gap: 6rem; align-items: center; position: relative; }
+    .tmpl-bauhaus .about-bauhaus::after { content: ''; position: absolute; width: 100px; height: 100px; background: var(--red); bottom: 6rem; right: 10%; }
+    .tmpl-bauhaus .about-shapes { position: relative; }
+    .tmpl-bauhaus .about-img { position: relative; z-index: 1; }
+    .tmpl-bauhaus .about-img img { width: 100%; height: 450px; object-fit: cover; }
+    .tmpl-bauhaus .about-img::before { content: ''; position: absolute; width: 80%; height: 80%; background: var(--blue); top: -30px; right: -30px; z-index: -1; }
+    .tmpl-bauhaus .about-content h2 { font-family: 'Bebas Neue', sans-serif; font-size: 4rem; margin-bottom: 2rem; }
+    .tmpl-bauhaus .about-content p { font-size: 1.1rem; line-height: 1.9; font-weight: 300; margin-bottom: 2rem; }
+    .tmpl-bauhaus .skills-bauhaus { display: flex; flex-wrap: wrap; gap: 1rem; }
+    .tmpl-bauhaus .skill-geo { display: flex; align-items: center; gap: 0.75rem; font-size: 0.9rem; font-weight: 500; }
+    .tmpl-bauhaus .skill-geo::before { content: ''; width: 20px; height: 20px; }
+    .tmpl-bauhaus .skill-geo:nth-child(1)::before { background: var(--red); }
+    .tmpl-bauhaus .skill-geo:nth-child(2)::before { background: var(--yellow); }
+    .tmpl-bauhaus .skill-geo:nth-child(3)::before { background: var(--blue); border-radius: 50%; }
+    .tmpl-bauhaus .skill-geo:nth-child(4)::before { width: 0; height: 0; border-left: 10px solid transparent; border-right: 10px solid transparent; border-bottom: 17px solid var(--red); }
+    .tmpl-bauhaus .contact-bauhaus { padding: 8rem 4rem; background: var(--red); color: #fff; position: relative; overflow: hidden; }
+    .tmpl-bauhaus .contact-bauhaus::before { content: ''; position: absolute; width: 400px; height: 400px; background: var(--yellow); border-radius: 50%; bottom: -200px; right: -100px; }
+    .tmpl-bauhaus .contact-bauhaus::after { content: ''; position: absolute; width: 200px; height: 200px; background: var(--blue); top: 2rem; left: 10%; }
+    .tmpl-bauhaus .contact-content { position: relative; z-index: 1; max-width: 600px; }
+    .tmpl-bauhaus .contact-content h2 { font-family: 'Bebas Neue', sans-serif; font-size: 5rem; margin-bottom: 1.5rem; }
+    .tmpl-bauhaus .contact-content p { font-size: 1.1rem; margin-bottom: 2rem; font-weight: 300; }
+    .tmpl-bauhaus .contact-email { font-family: 'Bebas Neue', sans-serif; font-size: 2.5rem; background: #fff; color: var(--black); padding: 1rem 2rem; display: inline-block; }
+    .tmpl-bauhaus .footer { padding: 2rem 4rem; display: flex; justify-content: space-between; align-items: center; border-top: 2px solid var(--black); }
+    .tmpl-bauhaus .footer-left { font-family: 'Bebas Neue', sans-serif; font-size: 1.25rem; }
+    .tmpl-bauhaus .footer-links { display: flex; gap: 2rem; }
+    .tmpl-bauhaus .footer-links a { font-size: 0.85rem; font-weight: 500; text-transform: uppercase; }
+    .tmpl-bauhaus .footer-links a:hover { color: var(--red); }

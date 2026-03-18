@@ -1,0 +1,209 @@
+
+    @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap');
+    :root { --primary: <?= $data['primary_color'] ?? '#6366f1' ?>; --accent: #ff6b35; }
+    .tmpl-creative { font-family: 'Space Grotesk', sans-serif; background: #fff; color: #000; margin: 0; padding: 0; }
+    .tmpl-creative * { box-sizing: border-box; }
+    .tmpl-creative a { color: inherit; text-decoration: none; }
+    
+    /* Navigation */
+    .tmpl-creative .nav {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        padding: 1.5rem 5%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        z-index: 1000;
+        background: transparent;
+    }
+    
+    .tmpl-creative .nav-container {
+        max-width: 1400px;
+        width: 100%;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    
+    .tmpl-creative .nav-logo {
+        font-weight: 700;
+        font-size: 1.25rem;
+    }
+    
+    .tmpl-creative .nav-logo img {
+        height: 32px;
+        border-radius: 6px;
+    }
+    
+    .tmpl-creative .nav-menu {
+        display: flex;
+        gap: 2rem;
+    }
+    
+    .tmpl-creative .nav-menu a {
+        font-size: 0.9rem;
+        font-weight: 600;
+        opacity: 0.8;
+        transition: opacity 0.3s;
+    }
+    
+    .tmpl-creative .nav-menu a:hover {
+        opacity: 1;
+    }
+    
+    .tmpl-creative .btn-cta {
+        background: #fff;
+        color: #000;
+        padding: 0.75rem 1.5rem;
+        border-radius: 30px;
+        font-weight: 600;
+        font-size: 0.875rem;
+        transition: all 0.3s;
+    }
+    
+    .tmpl-creative .btn-cta:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+    
+    /* Footer */
+    .tmpl-creative .footer-cta {
+        background: var(--accent);
+        padding: 80px 5%;
+        text-align: center;
+    }
+    
+    .tmpl-creative .footer-cta h2 {
+        font-size: 2.5rem;
+        font-weight: 700;
+        margin-bottom: 1rem;
+    }
+    
+    .tmpl-creative .footer-cta p {
+        font-size: 1.1rem;
+        margin-bottom: 2rem;
+        opacity: 0.9;
+    }
+    
+    .tmpl-creative .footer-cta .btn-primary {
+        display: inline-block;
+        background: #000;
+        color: #fff;
+        padding: 1rem 2rem;
+        border-radius: 30px;
+        font-weight: 600;
+    }
+    
+    .tmpl-creative .footer-main {
+        background: #000;
+        padding: 60px 5% 30px;
+    }
+    
+    .tmpl-creative .footer-container {
+        max-width: 1400px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: 1.5fr 1fr;
+        gap: 60px;
+    }
+    
+    .tmpl-creative .footer-logo {
+        font-weight: 700;
+        font-size: 1.5rem;
+        display: block;
+        margin-bottom: 1rem;
+    }
+    
+    .tmpl-creative .footer-logo img {
+        height: 32px;
+        border-radius: 6px;
+    }
+    
+    .tmpl-creative .footer-social {
+        display: flex;
+        gap: 1rem;
+        margin-top: 1.5rem;
+    }
+    
+    .tmpl-creative .footer-social a {
+        width: 40px;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: rgba(255,255,255,0.1);
+        border-radius: 50%;
+        transition: all 0.3s;
+    }
+    
+    .tmpl-creative .footer-social a:hover {
+        background: var(--accent);
+    }
+    
+    .tmpl-creative .footer-links {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 2rem;
+    }
+    
+    .tmpl-creative .footer-col h4 {
+        font-size: 0.75rem;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        margin-bottom: 1rem;
+        opacity: 0.6;
+    }
+    
+    .tmpl-creative .footer-col a {
+        display: block;
+        font-size: 0.9rem;
+        margin-bottom: 0.5rem;
+        opacity: 0.8;
+        transition: opacity 0.3s;
+    }
+    
+    .tmpl-creative .footer-col a:hover {
+        opacity: 1;
+    }
+    
+    .tmpl-creative .footer-bottom {
+        background: #000;
+        padding: 20px 5%;
+        text-align: center;
+        font-size: 0.85rem;
+        opacity: 0.5;
+    }
+    .tmpl-creative .nav { position: fixed; top: 0; left: 0; right: 0; padding: 1.5rem 5%; display: flex; justify-content: space-between; align-items: center; z-index: 100; mix-blend-mode: difference; }
+    .tmpl-creative .nav a { color: #fff; font-weight: 600; }
+    .tmpl-creative .hero { min-height: 100vh; background: var(--primary); color: #fff; padding: 100px 5%; display: flex; flex-direction: column; justify-content: center; position: relative; overflow: hidden; }
+    .tmpl-creative .hero::before { content: ''; position: absolute; top: -50%; right: -20%; width: 100%; height: 200%; background: linear-gradient(45deg, transparent, rgba(255,255,255,0.1)); transform: rotate(-15deg); }
+    .tmpl-creative .hero-content { position: relative; z-index: 2; max-width: 1400px; margin: 0 auto; width: 100%; display: grid; grid-template-columns: 1.5fr 1fr; gap: 60px; align-items: center; }
+    .tmpl-creative .hero h1 { font-size: 6rem; line-height: 0.95; font-weight: 700; text-transform: uppercase; letter-spacing: -0.03em; margin-bottom: 2rem; }
+    .tmpl-creative .hero p { font-size: 1.25rem; line-height: 1.6; max-width: 500px; opacity: 0.9; }
+    .tmpl-creative .hero-img { position: relative; }
+    .tmpl-creative .hero-img img { width: 100%; height: 450px; object-fit: cover; border-radius: 30px; border: 4px solid #fff; }
+    .tmpl-creative .scroll-indicator { position: absolute; bottom: 40px; left: 50%; transform: translateX(-50%); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.2em; opacity: 0.7; }
+    .tmpl-creative .section { padding: 100px 5%; max-width: 1400px; margin: 0 auto; }
+    .tmpl-creative .section-title { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.3em; color: #999; margin-bottom: 3rem; display: flex; align-items: center; gap: 1rem; }
+    .tmpl-creative .section-title::after { content: ''; flex: 1; height: 1px; background: #eee; }
+    .tmpl-creative .projects-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 3rem; }
+    .tmpl-creative .project-card { position: relative; overflow: hidden; border-radius: 30px; cursor: pointer; transition: transform 0.5s ease; }
+    .tmpl-creative .project-card:hover { transform: scale(1.02); }
+    .tmpl-creative .project-card img { width: 100%; height: 400px; object-fit: cover; transition: transform 0.5s ease; }
+    .tmpl-creative .project-card:hover img { transform: scale(1.1); }
+    .tmpl-creative .project-overlay { position: absolute; bottom: 0; left: 0; right: 0; padding: 2rem; background: linear-gradient(to top, rgba(0,0,0,0.9), transparent); color: #fff; }
+    .tmpl-creative .project-overlay h3 { font-size: 1.5rem; font-weight: 600; margin-bottom: 0.5rem; }
+    .tmpl-creative .project-overlay p { opacity: 0.8; font-size: 0.9rem; }
+    .tmpl-creative .about-section { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+    .tmpl-creative .about-text { font-size: 2rem; line-height: 1.5; font-weight: 500; }
+    .tmpl-creative .about-img img { width: 100%; height: 500px; object-fit: cover; border-radius: 30px; }
+    .tmpl-creative .skills { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 3rem; }
+    .tmpl-creative .skill-tag { background: #000; color: #fff; padding: 12px 24px; border-radius: 0 20px 0 20px; font-weight: 600; font-size: 0.9rem; }
+    .tmpl-creative .contact { background: #000; color: #fff; padding: 120px 5%; }
+    .tmpl-creative .contact-content { max-width: 1400px; margin: 0 auto; display: flex; justify-content: space-between; align-items: flex-end; }
+    .tmpl-creative .contact h2 { font-size: 4rem; font-weight: 700; line-height: 1.1; }
+    .tmpl-creative .contact-email { font-size: 1.5rem; color: var(--accent); }
+    .tmpl-creative footer { padding: 2rem 5%; background: #000; color: #fff; display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #222; }

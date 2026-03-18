@@ -1,0 +1,52 @@
+
+    @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap');
+    .tmpl-graphic { font-family: 'Space Grotesk', sans-serif; background: #ff4d00; color: #fff; margin: 0; min-height: 100vh; }
+    .tmpl-graphic * { box-sizing: border-box; }
+    .tmpl-graphic a { color: inherit; text-decoration: none; }
+    .tmpl-graphic .nav { padding: 2rem 3rem; display: flex; justify-content: space-between; align-items: center; mix-blend-mode: difference; position: fixed; width: 100%; z-index: 100; }
+    .tmpl-graphic .nav-logo { font-weight: 700; font-size: 1rem; letter-spacing: 0.2em; text-transform: uppercase; }
+    .tmpl-graphic .nav-links { display: flex; gap: 2rem; font-weight: 600; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.1em; }
+    .tmpl-graphic .hero { min-height: 100vh; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; padding: 2rem; }
+    .tmpl-graphic .hero-bg { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
+    .tmpl-graphic .shape { position: absolute; border-radius: 50%; mix-blend-mode: multiply; }
+    .tmpl-graphic .shape-1 { width: 600px; height: 600px; background: #ff8c00; top: -100px; right: -100px; animation: float1 15s infinite ease-in-out; }
+    .tmpl-graphic .shape-2 { width: 400px; height: 400px; background: #e64000; bottom: -100px; left: -100px; animation: float2 12s infinite ease-in-out; }
+    .tmpl-graphic .shape-3 { width: 300px; height: 300px; background: #fff; opacity: 0.1; top: 50%; left: 20%; }
+    @keyframes float1 { 0%, 100% { transform: translate(0,0) scale(1); } 50% { transform: translate(-50px, 50px) scale(1.1); } }
+    @keyframes float2 { 0%, 100% { transform: translate(0,0); } 50% { transform: translate(30px, -30px); } }
+    .tmpl-graphic .hero-content { position: relative; z-index: 1; text-align: center; }
+    .tmpl-graphic .hero-name { font-size: clamp(4rem, 15vw, 12rem); font-weight: 700; line-height: 0.9; letter-spacing: -0.06em; text-transform: uppercase; margin: 0; }
+    .tmpl-graphic .hero-role { font-size: 1rem; font-weight: 500; letter-spacing: 0.3em; text-transform: uppercase; margin-top: 2rem; opacity: 0.9; }
+    .tmpl-graphic .scroll-hint { position: absolute; bottom: 3rem; left: 50%; transform: translateX(-50%); font-size: 0.75rem; letter-spacing: 0.2em; text-transform: uppercase; animation: bounce 2s infinite; }
+    @keyframes bounce { 0%, 100% { transform: translateX(-50%) translateY(0); } 50% { transform: translateX(-50%) translateY(10px); } }
+    .tmpl-graphic .work-section { background: #fff; color: #0a0a0a; padding: 8rem 3rem; }
+    .tmpl-graphic .section-header { margin-bottom: 4rem; }
+    .tmpl-graphic .section-label { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.3em; text-transform: uppercase; color: #ff4d00; margin-bottom: 1rem; display: block; }
+    .tmpl-graphic .section-title { font-size: clamp(2.5rem, 6vw, 5rem); font-weight: 700; letter-spacing: -0.04em; line-height: 1; margin: 0; }
+    .tmpl-graphic .work-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem; }
+    .tmpl-graphic .work-item { position: relative; overflow: hidden; border-radius: 1rem; aspect-ratio: 4/3; cursor: pointer; }
+    .tmpl-graphic .work-item img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.8s ease; }
+    .tmpl-graphic .work-item:hover img { transform: scale(1.1); }
+    .tmpl-graphic .work-overlay { position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.9) 0%, transparent 60%); display: flex; flex-direction: column; justify-content: flex-end; padding: 2rem; }
+    .tmpl-graphic .work-item h3 { font-size: 1.5rem; font-weight: 700; color: #fff; margin: 0 0 0.5rem; }
+    .tmpl-graphic .work-item span { font-size: 0.8rem; color: #ff4d00; font-weight: 600; text-transform: uppercase; letter-spacing: 0.15em; }
+    .tmpl-graphic .about-section { background: #0a0a0a; color: #fff; padding: 8rem 3rem; display: grid; grid-template-columns: 1fr 1fr; gap: 6rem; }
+    .tmpl-graphic .about-section h2 { font-size: 3rem; font-weight: 700; letter-spacing: -0.03em; margin: 0 0 2rem; }
+    .tmpl-graphic .about-section p { font-size: 1.1rem; line-height: 1.9; color: #888; }
+    .tmpl-graphic .skills-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 3rem; }
+    .tmpl-graphic .skill { background: #1a1a1a; padding: 1.5rem; border-radius: 0.75rem; }
+    .tmpl-graphic .skill h4 { font-size: 1rem; font-weight: 700; margin: 0 0 0.5rem; }
+    .tmpl-graphic .skill p { font-size: 0.85rem; color: #666; margin: 0; }
+    .tmpl-graphic .contact-section { background: #ff4d00; color: #fff; padding: 8rem 3rem; text-align: center; }
+    .tmpl-graphic .contact-section h2 { font-size: clamp(2.5rem, 6vw, 5rem); font-weight: 700; letter-spacing: -0.03em; margin: 0 0 2rem; }
+    .tmpl-graphic .contact-email { font-size: 1.5rem; font-weight: 600; border-bottom: 3px solid #fff; padding-bottom: 0.25rem; }
+    .tmpl-graphic .footer { background: #0a0a0a; color: #fff; padding: 4rem 3rem; }
+    .tmpl-graphic .footer-content { display: flex; justify-content: space-between; align-items: flex-start; max-width: 1400px; margin: 0 auto; }
+    .tmpl-graphic .footer-left h3 { font-size: 2rem; font-weight: 700; margin: 0 0 1rem; }
+    .tmpl-graphic .footer-left p { color: #666; font-size: 0.9rem; max-width: 400px; }
+    .tmpl-graphic .footer-right { display: flex; gap: 4rem; }
+    .tmpl-graphic .footer-col h4 { font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.2em; color: #ff4d00; margin-bottom: 1rem; }
+    .tmpl-graphic .footer-col a { display: block; font-size: 0.9rem; color: #888; margin-bottom: 0.75rem; transition: color 0.3s; }
+    .tmpl-graphic .footer-col a:hover { color: #fff; }
+    .tmpl-graphic .footer-divider { height: 1px; background: #222; margin: 3rem 0 2rem; }
+    .tmpl-graphic .footer-bottom { display: flex; justify-content: space-between; font-size: 0.8rem; color: #555; }

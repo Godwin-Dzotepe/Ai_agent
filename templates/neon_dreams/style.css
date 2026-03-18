@@ -1,0 +1,657 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap');
+
+:root { 
+    --primary: #00f5ff; 
+    --secondary: #ff00ff;
+    --accent: #8b5cf6;
+    --bg: #0a0a0f;
+    --bg-alt: #12121a;
+    --text: #ffffff;
+    --text-muted: #9ca3af;
+    --card-bg: #1a1a24;
+    --border: #2a2a3a;
+}
+
+.tmpl-neon-dreams { 
+    font-family: 'Outfit', sans-serif; 
+    background: var(--bg); 
+    color: var(--text); 
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+.tmpl-neon-dreams * { box-sizing: border-box; margin: 0; padding: 0; }
+.tmpl-neon-dreams a { color: inherit; text-decoration: none; }
+
+/* Navigation */
+.tmpl-neon-dreams .nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    padding: 1.25rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(10, 10, 15, 0.9);
+    backdrop-filter: blur(20px);
+    z-index: 1000;
+    border-bottom: 1px solid rgba(0, 245, 255, 0.1);
+}
+
+.tmpl-neon-dreams .nav-container {
+    max-width: 1400px;
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.tmpl-neon-dreams .nav-logo {
+    font-size: 1.5rem;
+    font-weight: 800;
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    letter-spacing: -0.02em;
+}
+
+.tmpl-neon-dreams .nav-logo img {
+    height: 36px;
+    border-radius: 8px;
+}
+
+.tmpl-neon-dreams .nav-menu {
+    display: flex;
+    gap: 2rem;
+}
+
+.tmpl-neon-dreams .nav-menu a {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--text-muted);
+    transition: all 0.3s;
+    position: relative;
+}
+
+.tmpl-neon-dreams .nav-menu a::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--primary);
+    transition: width 0.3s;
+}
+
+.tmpl-neon-dreams .nav-menu a:hover {
+    color: var(--text);
+}
+
+.tmpl-neon-dreams .nav-menu a:hover::after {
+    width: 100%;
+}
+
+.tmpl-neon-dreams .nav-cta {
+    padding: 0.6rem 1.5rem;
+    background: linear-gradient(135deg, var(--primary), var(--accent));
+    color: #000;
+    font-size: 0.875rem;
+    font-weight: 700;
+    border-radius: 8px;
+    transition: all 0.3s;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.tmpl-neon-dreams .nav-cta:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 30px -10px var(--primary);
+}
+
+/* Hero */
+.tmpl-neon-dreams .hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 120px 5% 80px;
+    position: relative;
+    overflow: hidden;
+}
+
+.tmpl-neon-dreams .hero-bg {
+    position: absolute;
+    inset: 0;
+    background: 
+        radial-gradient(ellipse at 20% 50%, rgba(0, 245, 255, 0.15) 0%, transparent 50%),
+        radial-gradient(ellipse at 80% 50%, rgba(255, 0, 255, 0.1) 0%, transparent 50%);
+}
+
+.tmpl-neon-dreams .hero-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+}
+
+.tmpl-neon-dreams .hero-content {
+    max-width: 600px;
+}
+
+.tmpl-neon-dreams .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    background: rgba(0, 245, 255, 0.1);
+    border: 1px solid rgba(0, 245, 255, 0.3);
+    border-radius: 100px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--primary);
+    margin-bottom: 1.5rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+.tmpl-neon-dreams .hero h1 {
+    font-size: clamp(3rem, 6vw, 5rem);
+    font-weight: 800;
+    line-height: 1.05;
+    margin-bottom: 1.5rem;
+    background: linear-gradient(135deg, #fff 0%, #a5b4fc 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.tmpl-neon-dreams .hero p {
+    font-size: 1.15rem;
+    color: var(--text-muted);
+    line-height: 1.8;
+    margin-bottom: 2rem;
+}
+
+.tmpl-neon-dreams .hero-buttons {
+    display: flex;
+    gap: 1rem;
+}
+
+.tmpl-neon-dreams .btn-primary {
+    padding: 1rem 2rem;
+    background: linear-gradient(135deg, var(--primary), var(--accent));
+    color: #000;
+    font-weight: 700;
+    border-radius: 8px;
+    transition: all 0.3s;
+}
+
+.tmpl-neon-dreams .btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 15px 30px -10px var(--primary);
+}
+
+.tmpl-neon-dreams .btn-secondary {
+    padding: 1rem 2rem;
+    background: transparent;
+    color: var(--text);
+    font-weight: 600;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    transition: all 0.3s;
+}
+
+.tmpl-neon-dreams .btn-secondary:hover {
+    border-color: var(--primary);
+    background: rgba(0, 245, 255, 0.1);
+}
+
+.tmpl-neon-dreams .hero-image {
+    position: relative;
+}
+
+.tmpl-neon-dreams .hero-image img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 2px solid var(--primary);
+    box-shadow: 0 0 40px rgba(0, 245, 255, 0.3);
+}
+
+.tmpl-neon-dreams .hero-glow {
+    position: absolute;
+    top: -20px;
+    right: -20px;
+    width: 100px;
+    height: 100px;
+    background: var(--secondary);
+    filter: blur(60px);
+    border-radius: 50%;
+    opacity: 0.5;
+}
+
+/* Sections */
+.tmpl-neon-dreams .section {
+    padding: 100px 5%;
+}
+
+.tmpl-neon-dreams .section-header {
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto 4rem;
+}
+
+.tmpl-neon-dreams .section-label {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    color: var(--primary);
+    margin-bottom: 1rem;
+}
+
+.tmpl-neon-dreams .section-title {
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+/* Projects */
+.tmpl-neon-dreams .projects {
+    background: var(--bg-alt);
+}
+
+.tmpl-neon-dreams .projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2rem;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.tmpl-neon-dreams .project-card {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    overflow: hidden;
+    transition: all 0.4s;
+}
+
+.tmpl-neon-dreams .project-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--primary);
+    box-shadow: 0 20px 40px -20px rgba(0, 245, 255, 0.3);
+}
+
+.tmpl-neon-dreams .project-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.tmpl-neon-dreams .project-info {
+    padding: 1.5rem;
+}
+
+.tmpl-neon-dreams .project-info h3 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.tmpl-neon-dreams .project-info p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    margin-bottom: 1rem;
+}
+
+.tmpl-neon-dreams .project-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.tmpl-neon-dreams .tech-tag {
+    font-size: 0.75rem;
+    padding: 0.3rem 0.75rem;
+    background: rgba(0, 245, 255, 0.1);
+    border-radius: 4px;
+    color: var(--primary);
+}
+
+/* Services */
+.tmpl-neon-dreams .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.tmpl-neon-dreams .service-card {
+    padding: 2rem;
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    transition: all 0.3s;
+}
+
+.tmpl-neon-dreams .service-card:hover {
+    border-color: var(--secondary);
+    transform: translateY(-4px);
+}
+
+.tmpl-neon-dreams .service-icon {
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+    color: #000;
+}
+
+.tmpl-neon-dreams .service-card h3 {
+    font-size: 1.15rem;
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+}
+
+.tmpl-neon-dreams .service-card p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+
+/* About */
+.tmpl-neon-dreams .about {
+    background: var(--bg-alt);
+}
+
+.tmpl-neon-dreams .about-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+}
+
+.tmpl-neon-dreams .about-image img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 16px;
+    border: 2px solid var(--secondary);
+    box-shadow: 0 0 40px rgba(255, 0, 255, 0.2);
+}
+
+.tmpl-neon-dreams .about-content h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.tmpl-neon-dreams .about-content p {
+    color: var(--text-muted);
+    font-size: 1.05rem;
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+}
+
+/* Testimonials */
+.tmpl-neon-dreams .testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.tmpl-neon-dreams .testimonial-card {
+    padding: 2rem;
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+}
+
+.tmpl-neon-dreams .testimonial-quote {
+    font-size: 1.05rem;
+    color: var(--text-muted);
+    margin-bottom: 1.5rem;
+    line-height: 1.7;
+    font-style: italic;
+}
+
+.tmpl-neon-dreams .testimonial-author strong {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+}
+
+.tmpl-neon-dreams .testimonial-author span {
+    font-size: 0.875rem;
+    color: var(--primary);
+}
+
+/* Contact */
+.tmpl-neon-dreams .contact {
+    background: linear-gradient(180deg, var(--bg) 0%, var(--bg-alt) 100%);
+    text-align: center;
+    padding: 120px 5%;
+    position: relative;
+    overflow: hidden;
+}
+
+.tmpl-neon-dreams .contact::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(0, 245, 255, 0.1) 0%, transparent 70%);
+    pointer-events: none;
+}
+
+.tmpl-neon-dreams .contact h2 {
+    font-size: clamp(2.5rem, 5vw, 3.5rem);
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+}
+
+.tmpl-neon-dreams .contact p {
+    font-size: 1.15rem;
+    color: var(--text-muted);
+    margin-bottom: 2rem;
+}
+
+.tmpl-neon-dreams .contact-email {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--primary);
+    border-bottom: 2px solid var(--primary);
+    padding-bottom: 4px;
+    transition: all 0.3s;
+}
+
+.tmpl-neon-dreams .contact-email:hover {
+    text-shadow: 0 0 20px var(--primary);
+}
+
+.tmpl-neon-dreams .contact-form {
+    max-width: 500px;
+    margin: 3rem auto 0;
+    display: grid;
+    gap: 1rem;
+    position: relative;
+    z-index: 1;
+}
+
+.tmpl-neon-dreams .contact-form input,
+.tmpl-neon-dreams .contact-form textarea {
+    width: 100%;
+    padding: 1rem;
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    color: var(--text);
+    font-size: 1rem;
+}
+
+.tmpl-neon-dreams .contact-form input:focus,
+.tmpl-neon-dreams .contact-form textarea:focus {
+    outline: none;
+    border-color: var(--primary);
+}
+
+.tmpl-neon-dreams .contact-form button {
+    padding: 1rem 2rem;
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    color: #000;
+    border: none;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.tmpl-neon-dreams .contact-form button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 30px -10px var(--primary);
+}
+
+/* Footer */
+.tmpl-neon-dreams .footer {
+    background: var(--bg-alt);
+    padding: 60px 5% 30px;
+    border-top: 1px solid var(--border);
+}
+
+.tmpl-neon-dreams .footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.5fr 2fr;
+    gap: 60px;
+}
+
+.tmpl-neon-dreams .footer-logo {
+    font-size: 1.5rem;
+    font-weight: 800;
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 1rem;
+    display: block;
+}
+
+.tmpl-neon-dreams .footer-desc {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.tmpl-neon-dreams .footer-links {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.tmpl-neon-dreams .footer-col h4 {
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 1.25rem;
+    color: var(--primary);
+}
+
+.tmpl-neon-dreams .footer-col a {
+    display: block;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    margin-bottom: 0.6rem;
+    transition: color 0.3s;
+}
+
+.tmpl-neon-dreams .footer-col a:hover {
+    color: var(--primary);
+}
+
+.tmpl-neon-dreams .footer-bottom {
+    max-width: 1200px;
+    margin: 40px auto 0;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 0.875rem;
+}
+
+.tmpl-neon-dreams .footer-social {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.tmpl-neon-dreams .footer-social a {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 50%;
+    color: var(--text-muted);
+    transition: all 0.3s;
+}
+
+.tmpl-neon-dreams .footer-social a:hover {
+    background: var(--primary);
+    color: #000;
+    border-color: var(--primary);
+}
+
+/* Responsive */
+@media (max-width: 968px) {
+    .tmpl-neon-dreams .hero-container,
+    .tmpl-neon-dreams .about-container,
+    .tmpl-neon-dreams .footer-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    
+    .tmpl-neon-dreams .nav-menu {
+        display: none;
+    }
+    
+    .tmpl-neon-dreams .hero {
+        padding-top: 100px;
+    }
+}
+
+@media (max-width: 640px) {
+    .tmpl-neon-dreams .hero h1 {
+        font-size: 2.5rem;
+    }
+    
+    .tmpl-neon-dreams .footer-links {
+        grid-template-columns: 1fr;
+    }
+}

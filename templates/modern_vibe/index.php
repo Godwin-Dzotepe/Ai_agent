@@ -1,0 +1,13 @@
+<?php
+/**
+ * Modern Vibe Template - Main Layout
+ */
+?>
+<div class="tmpl-modern-vibe">
+    <?php include __DIR__ . '/components/header.php'; ?>
+    <?php include __DIR__ . '/components/hero.php'; ?>
+    <?php include __DIR__ . '/components/projects.php'; ?>
+    <?php include __DIR__ . '/components/about.php'; ?>
+    <?php include __DIR__ . '/components/contact.php'; ?>
+    <?php include __DIR__ . '/components/footer.php'; ?>
+</div>

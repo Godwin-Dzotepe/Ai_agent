@@ -1,0 +1,52 @@
+
+    @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@400;500;600;700&display=swap');
+    :root { --neon-yellow: #f9f002; --neon-cyan: #00f0ff; --neon-pink: #ff003c; }
+    .tmpl-cyber { font-family: 'Rajdhani', sans-serif; background: #050505; color: #fff; margin: 0; padding: 0; position: relative; overflow-x: hidden; }
+    .tmpl-cyber::before { content: ''; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: repeating-linear-gradient(0deg, rgba(0,0,0,0.1) 0px, rgba(0,0,0,0.1) 1px, transparent 1px, transparent 2px); pointer-events: none; z-index: 1000; }
+    .tmpl-cyber * { box-sizing: border-box; }
+    .tmpl-cyber a { color: inherit; text-decoration: none; }
+    .tmpl-cyber .glitch { text-shadow: 2px 2px var(--neon-pink), -2px -2px var(--neon-cyan); }
+    .tmpl-cyber .nav { position: fixed; top: 0; left: 0; right: 0; padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; background: rgba(5,5,5,0.9); backdrop-filter: blur(10px); z-index: 100; border-bottom: 2px solid var(--neon-yellow); }
+    .tmpl-cyber .nav-logo { font-family: 'Orbitron', sans-serif; font-weight: 900; font-size: 1.5rem; color: var(--neon-yellow); text-transform: uppercase; letter-spacing: 4px; }
+    .tmpl-cyber .nav-links { display: flex; gap: 2rem; }
+    .tmpl-cyber .nav-links a { font-size: 0.9rem; color: var(--neon-cyan); text-transform: uppercase; letter-spacing: 2px; transition: all 0.3s; }
+    .tmpl-cyber .nav-links a:hover { color: var(--neon-pink); text-shadow: 0 0 10px var(--neon-pink); }
+    .tmpl-cyber .status-bar { background: var(--neon-yellow); color: #000; padding: 8px 5%; font-weight: 700; text-transform: uppercase; display: flex; justify-content: space-between; font-size: 0.8rem; letter-spacing: 2px; }
+    .tmpl-cyber .hero { min-height: 100vh; display: flex; align-items: center; padding: 120px 5%; position: relative; }
+    .tmpl-cyber .hero::before { content: ''; position: absolute; top: 0; right: 0; width: 50%; height: 100%; background: linear-gradient(135deg, rgba(0,240,255,0.1), transparent); clip-path: polygon(30% 0, 100% 0, 100% 100%, 0 100%); }
+    .tmpl-cyber .hero-content { max-width: 1400px; margin: 0 auto; display: grid; grid-template-columns: 1.2fr 1fr; gap: 60px; align-items: center; width: 100%; position: relative; z-index: 2; }
+    .tmpl-cyber .hero h1 { font-family: 'Orbitron', sans-serif; font-size: 5rem; font-weight: 900; text-transform: uppercase; line-height: 1; margin-bottom: 2rem; }
+    .tmpl-cyber .hero h1 span { color: var(--neon-yellow); }
+    .tmpl-cyber .hero-bio { background: rgba(255,0,60,0.1); border-left: 4px solid var(--neon-pink); padding: 1.5rem; margin-bottom: 2rem; }
+    .tmpl-cyber .hero-bio p { font-size: 1.25rem; letter-spacing: 1px; line-height: 1.6; }
+    .tmpl-cyber .hero-btns { display: flex; gap: 1rem; }
+    .tmpl-cyber .btn-neon { background: transparent; border: 2px solid var(--neon-cyan); color: var(--neon-cyan); padding: 1rem 2rem; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; transition: all 0.3s; clip-path: polygon(10px 0, 100% 0, calc(100% - 10px) 100%, 0 100%); }
+    .tmpl-cyber .btn-neon:hover { background: var(--neon-cyan); color: #000; box-shadow: 0 0 30px var(--neon-cyan); }
+    .tmpl-cyber .btn-solid { background: var(--neon-yellow); color: #000; border: none; padding: 1rem 2rem; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; clip-path: polygon(10px 0, 100% 0, calc(100% - 10px) 100%, 0 100%); }
+    .tmpl-cyber .hero-img { position: relative; }
+    .tmpl-cyber .hero-img img { width: 100%; height: 500px; object-fit: cover; border: 4px solid var(--neon-cyan); clip-path: polygon(0 0, 100% 0, 100% 90%, 90% 100%, 0 100%); }
+    .tmpl-cyber .hero-img::after { content: 'PROFILE_DATA'; position: absolute; bottom: 20px; left: 20px; background: var(--neon-yellow); color: #000; padding: 8px 16px; font-weight: 700; font-size: 0.8rem; letter-spacing: 2px; }
+    .tmpl-cyber .section { padding: 100px 5%; max-width: 1400px; margin: 0 auto; }
+    .tmpl-cyber .section-header { display: flex; align-items: center; gap: 2rem; margin-bottom: 3rem; }
+    .tmpl-cyber .section-title { font-family: 'Orbitron', sans-serif; font-size: 2rem; font-weight: 700; text-transform: uppercase; letter-spacing: 4px; }
+    .tmpl-cyber .section-line { flex: 1; height: 2px; background: linear-gradient(90deg, var(--neon-cyan), transparent); }
+    .tmpl-cyber .projects-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem; }
+    .tmpl-cyber .project-card { background: rgba(0,0,0,0.8); border: 2px solid var(--neon-cyan); padding: 0; overflow: hidden; transition: all 0.3s; position: relative; clip-path: polygon(0 0, 100% 0, 100% 90%, 90% 100%, 0 100%); }
+    .tmpl-cyber .project-card:hover { border-color: var(--neon-pink); box-shadow: 0 0 30px rgba(255,0,60,0.3), inset 0 0 30px rgba(255,0,60,0.1); }
+    .tmpl-cyber .project-card img { width: 100%; height: 250px; object-fit: cover; }
+    .tmpl-cyber .project-info { padding: 1.5rem; border-top: 2px solid var(--neon-cyan); }
+    .tmpl-cyber .project-card h3 { font-family: 'Orbitron', sans-serif; font-size: 1.25rem; font-weight: 700; margin-bottom: 0.5rem; text-transform: uppercase; letter-spacing: 2px; }
+    .tmpl-cyber .project-card p { color: #888; font-size: 0.9rem; }
+    .tmpl-cyber .project-tag { display: inline-block; background: var(--neon-yellow); color: #000; padding: 4px 12px; font-size: 0.7rem; font-weight: 700; margin-top: 1rem; text-transform: uppercase; letter-spacing: 1px; }
+    .tmpl-cyber .skills-section { border-top: 2px solid var(--neon-yellow); border-bottom: 2px solid var(--neon-yellow); padding: 60px 5%; margin: 60px 0; }
+    .tmpl-cyber .skills-grid { display: flex; flex-wrap: wrap; gap: 1rem; max-width: 1400px; margin: 0 auto; }
+    .tmpl-cyber .skill-pill { border: 1px solid var(--neon-cyan); padding: 10px 20px; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px; transition: all 0.3s; color: var(--neon-cyan); }
+    .tmpl-cyber .skill-pill:hover { background: var(--neon-cyan); color: #000; }
+    .tmpl-cyber .contact { text-align: center; padding: 100px 5%; position: relative; }
+    .tmpl-cyber .contact::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px; background: linear-gradient(90deg, transparent, var(--neon-cyan), transparent); }
+    .tmpl-cyber .contact h2 { font-family: 'Orbitron', sans-serif; font-size: 3rem; font-weight: 900; margin-bottom: 1.5rem; text-transform: uppercase; }
+    .tmpl-cyber .contact p { color: #888; font-size: 1.1rem; margin-bottom: 2rem; }
+    .tmpl-cyber .contact-email { font-family: 'Orbitron', sans-serif; font-size: 1.5rem; color: var(--neon-yellow); text-shadow: 0 0 20px var(--neon-yellow); }
+    .tmpl-cyber footer { padding: 2rem 5%; border-top: 2px solid #222; display: flex; justify-content: space-between; align-items: center; }
+    .tmpl-cyber .social-links { display: flex; gap: 2rem; }
+    .tmpl-cyber .social-links a { color: var(--neon-cyan); text-transform: uppercase; font-size: 0.8rem; letter-spacing: 2px; }

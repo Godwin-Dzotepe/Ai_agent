@@ -1,0 +1,40 @@
+
+    @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+    .tmpl-studio { --accent: #000; --bg: #fff; --muted: #64748b; font-family: 'Plus Jakarta Sans', sans-serif; background: var(--bg); color: var(--accent); margin: 0; }
+    .tmpl-studio * { box-sizing: border-box; }
+    .tmpl-studio a { color: inherit; text-decoration: none; }
+    .tmpl-studio .nav { padding: 2rem 3rem; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #f0f0f0; }
+    .tmpl-studio .nav-logo { font-weight: 800; font-size: 1.5rem; letter-spacing: -0.03em; text-transform: uppercase; }
+    .tmpl-studio .nav-links { display: flex; gap: 2.5rem; font-weight: 500; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; }
+    .tmpl-studio .nav-links a:hover { opacity: 0.5; }
+    .tmpl-studio .hero { padding: 8rem 3rem; border-bottom: 1px solid #f0f0f0; }
+    .tmpl-studio .hero h1 { font-size: clamp(4rem, 12vw, 12rem); line-height: 0.85; font-weight: 800; letter-spacing: -0.06em; margin: 0; text-transform: uppercase; }
+    .tmpl-studio .hero-meta { display: grid; grid-template-columns: 1fr 1fr; margin-top: 4rem; gap: 3rem; }
+    .tmpl-studio .hero-meta p { font-size: 1.25rem; line-height: 1.6; color: var(--muted); max-width: 500px; }
+    .tmpl-studio .hero-status { text-align: right; font-weight: 600; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); }
+    .tmpl-studio .hero-status span { display: block; color: var(--accent); margin-bottom: 0.5rem; }
+    .tmpl-studio .work-grid { display: grid; grid-template-columns: repeat(2, 1fr); }
+    .tmpl-studio .work-item { padding: 3rem; border-bottom: 1px solid #f0f0f0; border-right: 1px solid #f0f0f0; transition: background 0.3s; }
+    .tmpl-studio .work-item:nth-child(2n) { border-right: none; }
+    .tmpl-studio .work-item:hover { background: #fafafa; }
+    .tmpl-studio .work-img { aspect-ratio: 4/5; overflow: hidden; background: #f5f5f5; }
+    .tmpl-studio .work-item img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(100%); transition: all 0.6s ease; }
+    .tmpl-studio .work-item:hover img { filter: grayscale(0%); transform: scale(1.03); }
+    .tmpl-studio .work-info { margin-top: 1.5rem; display: flex; justify-content: space-between; align-items: flex-end; }
+    .tmpl-studio .work-info h3 { font-size: 1.75rem; font-weight: 700; margin: 0; letter-spacing: -0.02em; }
+    .tmpl-studio .work-info span { font-size: 0.7rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.1em; font-weight: 600; }
+    .tmpl-studio .about { padding: 6rem 3rem; display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; border-bottom: 1px solid #f0f0f0; }
+    .tmpl-studio .about h2 { font-size: 3rem; font-weight: 800; letter-spacing: -0.03em; margin: 0 0 2rem; }
+    .tmpl-studio .about p { font-size: 1.1rem; line-height: 1.9; color: var(--muted); }
+    .tmpl-studio .skills-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin-top: 2rem; }
+    .tmpl-studio .skill-item { padding: 1.25rem; background: #f8f8f8; font-weight: 600; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; }
+    .tmpl-studio .contact { padding: 6rem 3rem; text-align: center; }
+    .tmpl-studio .contact h2 { font-size: 4rem; font-weight: 800; letter-spacing: -0.04em; margin: 0 0 1.5rem; }
+    .tmpl-studio .contact p { font-size: 1.1rem; color: var(--muted); margin-bottom: 2rem; }
+    .tmpl-studio .contact-btn { display: inline-block; background: var(--accent); color: #fff; padding: 1.25rem 3rem; font-weight: 700; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.1em; transition: all 0.3s; }
+    .tmpl-studio .contact-btn:hover { transform: translateY(-3px); box-shadow: 0 10px 30px rgba(0,0,0,0.15); }
+    .tmpl-studio .footer { padding: 2rem 3rem; display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; border-top: 1px solid #f0f0f0; font-size: 0.8rem; }
+    .tmpl-studio .footer-col h4 { font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; margin: 0 0 1rem; font-size: 0.7rem; color: var(--muted); }
+    .tmpl-studio .footer-col a { display: block; margin-bottom: 0.5rem; color: var(--accent); transition: opacity 0.3s; }
+    .tmpl-studio .footer-col a:hover { opacity: 0.5; }
+    .tmpl-studio .footer-bottom { grid-column: 1 / -1; display: flex; justify-content: space-between; padding-top: 2rem; border-top: 1px solid #f0f0f0; color: var(--muted); font-size: 0.75rem; }

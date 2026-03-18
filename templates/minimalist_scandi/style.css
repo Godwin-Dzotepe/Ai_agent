@@ -1,0 +1,37 @@
+
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+    
+    :root {
+        --primary: <?= $data['primary_color'] ?? '#8c7d70' ?>;
+        --secondary: <?= $data['secondary_color'] ?? '#d9d1c7' ?>;
+        --bg: #f9f9f7;
+        --text: #1a1a1a;
+    }
+    
+    .tmpl-minimalist_scandi {
+        font-family: 'Inter', sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        margin: 0;
+        padding: 0;
+    }
+    
+    .tmpl-minimalist_scandi .hero {
+        padding: 100px 5%;
+        text-align: center;
+    }
+    
+    .tmpl-minimalist_scandi .hero h1 {
+        font-size: 4rem;
+        margin-bottom: 20px;
+        color: var(--primary);
+    }
+    
+    .tmpl-minimalist_scandi .project-card {
+        border: 1px solid rgba(0,0,0,0.1);
+        padding: 20px;
+        border-radius: 12px;
+        margin-bottom: 20px;
+        background: var(--secondary);
+    }
+    

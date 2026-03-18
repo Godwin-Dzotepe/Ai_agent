@@ -1,0 +1,58 @@
+
+    @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Nunito+Sans:wght@300;400;600&display=swap');
+    :root { --sage: #a7c4a0; --terracotta: #c4836a; --cream: #f9f5f0; --earth: #5c4033; --moss: #4a5d45; }
+    .tmpl-organic { font-family: 'Nunito Sans', sans-serif; margin: 0; padding: 0; background: var(--cream); color: var(--earth); overflow-x: hidden; }
+    .tmpl-organic * { box-sizing: border-box; }
+    .tmpl-organic a { color: inherit; text-decoration: none; }
+    .tmpl-organic .nav { position: fixed; top: 0; left: 0; right: 0; padding: 2rem 4rem; display: flex; justify-content: space-between; align-items: center; z-index: 100; }
+    .tmpl-organic .nav-logo { font-family: 'Cormorant Garamond', serif; font-size: 1.75rem; font-weight: 500; }
+    .tmpl-organic .nav-links { display: flex; gap: 3rem; }
+    .tmpl-organic .nav-links a { font-size: 0.9rem; font-weight: 400; position: relative; }
+    .tmpl-organic .nav-links a::after { content: ''; position: absolute; width: 6px; height: 6px; background: var(--terracotta); border-radius: 50%; bottom: -10px; left: 50%; transform: translateX(-50%) scale(0); transition: transform 0.3s; }
+    .tmpl-organic .nav-links a:hover::after { transform: translateX(-50%) scale(1); }
+    .tmpl-organic .hero-organic { min-height: 100vh; display: flex; align-items: center; padding: 0 4rem; position: relative; }
+    .tmpl-organic .blob { position: absolute; border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%; animation: morph 8s ease-in-out infinite; }
+    .tmpl-organic .blob-1 { width: 500px; height: 500px; background: linear-gradient(135deg, var(--sage) 0%, #d4e4d1 100%); top: 10%; right: 5%; opacity: 0.6; }
+    .tmpl-organic .blob-2 { width: 300px; height: 300px; background: linear-gradient(135deg, var(--terracotta) 0%, #e8b5a5 100%); bottom: 15%; left: 10%; opacity: 0.4; animation-delay: -4s; }
+    @keyframes morph { 0%, 100% { border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%; } 50% { border-radius: 30% 60% 70% 40% / 50% 60% 30% 60%; } }
+    .tmpl-organic .hero-content { max-width: 600px; position: relative; z-index: 1; }
+    .tmpl-organic .hero-eyebrow { font-size: 0.8rem; letter-spacing: 0.2em; color: var(--moss); text-transform: uppercase; margin-bottom: 1.5rem; }
+    .tmpl-organic .hero-title { font-family: 'Cormorant Garamond', serif; font-size: 4.5rem; font-weight: 400; line-height: 1.15; margin-bottom: 2rem; }
+    .tmpl-organic .hero-title em { font-style: italic; color: var(--terracotta); }
+    .tmpl-organic .hero-desc { font-size: 1.1rem; line-height: 1.9; color: #7a6d63; font-weight: 300; margin-bottom: 2.5rem; }
+    .tmpl-organic .hero-btn { display: inline-flex; align-items: center; gap: 1rem; background: var(--moss); color: #fff; padding: 1rem 2rem; border-radius: 50px; font-size: 0.9rem; font-weight: 400; transition: all 0.4s; }
+    .tmpl-organic .hero-btn:hover { background: var(--earth); }
+    .tmpl-organic .hero-image { position: absolute; right: 8%; top: 50%; transform: translateY(-50%); z-index: 1; }
+    .tmpl-organic .hero-image img { width: 380px; height: 480px; object-fit: cover; border-radius: 200px 200px 100px 100px; }
+    .tmpl-organic .work-organic { padding: 8rem 4rem; position: relative; }
+    .tmpl-organic .section-header { text-align: center; margin-bottom: 4rem; }
+    .tmpl-organic .section-label { font-size: 0.75rem; letter-spacing: 0.25em; color: var(--terracotta); text-transform: uppercase; margin-bottom: 1rem; }
+    .tmpl-organic .section-title { font-family: 'Cormorant Garamond', serif; font-size: 3rem; font-weight: 400; }
+    .tmpl-organic .work-flow { display: flex; flex-direction: column; gap: 4rem; }
+    .tmpl-organic .work-item { display: flex; gap: 4rem; align-items: center; }
+    .tmpl-organic .work-item:nth-child(even) { flex-direction: row-reverse; }
+    .tmpl-organic .work-img { flex: 1; overflow: hidden; border-radius: 20px; }
+    .tmpl-organic .work-img img { width: 100%; height: 350px; object-fit: cover; transition: transform 0.5s; }
+    .tmpl-organic .work-item:hover .work-img img { transform: scale(1.05); }
+    .tmpl-organic .work-info { flex: 1; }
+    .tmpl-organic .work-num { font-size: 0.7rem; letter-spacing: 0.2em; color: var(--sage); margin-bottom: 1rem; }
+    .tmpl-organic .work-info h3 { font-family: 'Cormorant Garamond', serif; font-size: 2rem; margin-bottom: 1rem; font-weight: 500; }
+    .tmpl-organic .work-info p { font-size: 1rem; color: #7a6d63; line-height: 1.8; font-weight: 300; }
+    .tmpl-organic .about-organic { padding: 8rem 4rem; background: var(--sage); position: relative; overflow: hidden; }
+    .tmpl-organic .about-organic::before { content: ''; position: absolute; width: 600px; height: 600px; background: rgba(255,255,255,0.3); border-radius: 50%; top: -300px; right: -200px; }
+    .tmpl-organic .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6rem; align-items: center; position: relative; z-index: 1; }
+    .tmpl-organic .about-img img { width: 100%; height: 450px; object-fit: cover; border-radius: 0 100px 0 100px; }
+    .tmpl-organic .about-content h2 { font-family: 'Cormorant Garamond', serif; font-size: 3rem; margin-bottom: 2rem; font-weight: 400; color: #fff; }
+    .tmpl-organic .about-content p { font-size: 1.1rem; line-height: 1.9; color: rgba(255,255,255,0.9); font-weight: 300; margin-bottom: 2rem; }
+    .tmpl-organic .skills-organic { display: flex; flex-wrap: wrap; gap: 1rem; }
+    .tmpl-organic .skill-leaf { padding: 0.75rem 1.5rem; background: rgba(255,255,255,0.25); border-radius: 50px; font-size: 0.85rem; color: #fff; }
+    .tmpl-organic .contact-organic { padding: 8rem 4rem; text-align: center; }
+    .tmpl-organic .contact-organic h2 { font-family: 'Cormorant Garamond', serif; font-size: 3.5rem; margin-bottom: 1.5rem; font-weight: 400; }
+    .tmpl-organic .contact-organic p { font-size: 1.1rem; color: #7a6d63; margin-bottom: 2.5rem; max-width: 500px; margin-left: auto; margin-right: auto; }
+    .tmpl-organic .contact-email { display: inline-block; font-family: 'Cormorant Garamond', serif; font-size: 1.75rem; color: var(--terracotta); border-bottom: 2px solid var(--terracotta); padding-bottom: 0.25rem; transition: color 0.3s; }
+    .tmpl-organic .contact-email:hover { color: var(--moss); border-color: var(--moss); }
+    .tmpl-organic .footer { padding: 3rem 4rem; display: flex; justify-content: space-between; align-items: center; border-top: 1px solid rgba(92,64,51,0.1); }
+    .tmpl-organic .footer-text { font-size: 0.85rem; color: #7a6d63; }
+    .tmpl-organic .footer-links { display: flex; gap: 2rem; }
+    .tmpl-organic .footer-links a { font-size: 0.85rem; color: #7a6d63; transition: color 0.3s; }
+    .tmpl-organic .footer-links a:hover { color: var(--terracotta); }

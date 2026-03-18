@@ -1,0 +1,37 @@
+
+    @import url('https://fonts.googleapis.com/css2?family=Plus Jakarta Sans:wght@300;400;500;600;700;800&display=swap');
+    
+    :root {
+        --primary: <?= $data['primary_color'] ?? '#6366f1' ?>;
+        --secondary: <?= $data['secondary_color'] ?? '#ffffff' ?>;
+        --bg: #f0f2f5;
+        --text: #1c1e21;
+    }
+    
+    .tmpl-glass_depth {
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        margin: 0;
+        padding: 0;
+    }
+    
+    .tmpl-glass_depth .hero {
+        padding: 100px 5%;
+        text-align: center;
+    }
+    
+    .tmpl-glass_depth .hero h1 {
+        font-size: 4rem;
+        margin-bottom: 20px;
+        color: var(--primary);
+    }
+    
+    .tmpl-glass_depth .project-card {
+        border: 1px solid rgba(0,0,0,0.1);
+        padding: 20px;
+        border-radius: 12px;
+        margin-bottom: 20px;
+        background: var(--secondary);
+    }
+    

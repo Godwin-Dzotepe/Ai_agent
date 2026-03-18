@@ -1,0 +1,45 @@
+
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+    :root { --primary: <?= $data['primary_color'] ?? '#6366f1' ?>; }
+    .tmpl-glass { font-family: 'Poppins', sans-serif; background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%); color: #fff; margin: 0; padding: 0; min-height: 100vh; position: relative; }
+    .tmpl-glass::before { content: ''; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: url('https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&q=80&w=1920') center/cover; opacity: 0.1; z-index: 0; }
+    .tmpl-glass * { box-sizing: border-box; position: relative; z-index: 1; }
+    .tmpl-glass a { color: inherit; text-decoration: none; }
+    .tmpl-glass .glass-card { background: rgba(255,255,255,0.1); backdrop-filter: blur(20px); border: 1px solid rgba(255,255,255,0.2); border-radius: 24px; }
+    .tmpl-glass .nav { position: fixed; top: 20px; left: 50%; transform: translateX(-50%); padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; z-index: 100; width: calc(100% - 40px); max-width: 1200px; background: rgba(255,255,255,0.1); backdrop-filter: blur(20px); border: 1px solid rgba(255,255,255,0.2); border-radius: 100px; }
+    .tmpl-glass .nav-logo { font-weight: 600; font-size: 1.25rem; }
+    .tmpl-glass .nav-links { display: flex; gap: 2rem; }
+    .tmpl-glass .nav-links a { font-size: 0.9rem; opacity: 0.8; transition: opacity 0.3s; }
+    .tmpl-glass .nav-links a:hover { opacity: 1; }
+    .tmpl-glass .nav-cta { background: #fff; color: #667eea; padding: 0.75rem 1.5rem; border-radius: 100px; font-weight: 600; font-size: 0.85rem; }
+    .tmpl-glass .hero { min-height: 100vh; display: flex; align-items: center; padding: 120px 5%; }
+    .tmpl-glass .hero-content { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; width: 100%; }
+    .tmpl-glass .hero h1 { font-size: 4rem; font-weight: 700; line-height: 1.1; margin-bottom: 1.5rem; }
+    .tmpl-glass .hero p { font-size: 1.1rem; opacity: 0.9; line-height: 1.7; margin-bottom: 2rem; }
+    .tmpl-glass .hero-btns { display: flex; gap: 1rem; }
+    .tmpl-glass .btn-glass { background: rgba(255,255,255,0.2); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.3); padding: 1rem 2rem; border-radius: 100px; font-weight: 500; }
+    .tmpl-glass .btn-solid { background: #fff; color: #667eea; padding: 1rem 2rem; border-radius: 100px; font-weight: 600; }
+    .tmpl-glass .hero-card { padding: 2rem; }
+    .tmpl-glass .hero-card img { width: 100%; height: 400px; object-fit: cover; border-radius: 16px; margin-bottom: 1.5rem; }
+    .tmpl-glass .hero-card h3 { font-size: 1.5rem; font-weight: 600; margin-bottom: 0.5rem; }
+    .tmpl-glass .hero-card p { opacity: 0.8; font-size: 0.95rem; }
+    .tmpl-glass .section { padding: 100px 5%; max-width: 1200px; margin: 0 auto; }
+    .tmpl-glass .section-title { font-size: 2.5rem; font-weight: 700; text-align: center; margin-bottom: 3rem; }
+    .tmpl-glass .projects-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+    .tmpl-glass .project-card { padding: 1.5rem; transition: transform 0.3s ease; }
+    .tmpl-glass .project-card:hover { transform: translateY(-8px); }
+    .tmpl-glass .project-card img { width: 100%; height: 200px; object-fit: cover; border-radius: 16px; margin-bottom: 1rem; }
+    .tmpl-glass .project-card h3 { font-size: 1.125rem; font-weight: 600; margin-bottom: 0.5rem; }
+    .tmpl-glass .project-card p { opacity: 0.7; font-size: 0.85rem; }
+    .tmpl-glass .skills-section { padding: 80px 5%; }
+    .tmpl-glass .skills-container { max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; }
+    .tmpl-glass .skill-tag { background: rgba(255,255,255,0.15); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.2); padding: 12px 24px; border-radius: 100px; font-size: 0.9rem; font-weight: 500; }
+    .tmpl-glass .contact { padding: 100px 5%; text-align: center; }
+    .tmpl-glass .contact-card { max-width: 600px; margin: 0 auto; padding: 4rem; }
+    .tmpl-glass .contact h2 { font-size: 2.5rem; font-weight: 700; margin-bottom: 1rem; }
+    .tmpl-glass .contact p { opacity: 0.9; margin-bottom: 2rem; }
+    .tmpl-glass .contact-email { font-size: 1.25rem; background: #fff; color: #667eea; padding: 1rem 2rem; border-radius: 100px; display: inline-block; font-weight: 600; }
+    .tmpl-glass footer { padding: 2rem 5%; border-top: 1px solid rgba(255,255,255,0.1); display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto; }
+    .tmpl-glass .social-links { display: flex; gap: 1.5rem; }
+    .tmpl-glass .social-links a { opacity: 0.7; transition: opacity 0.3s; }
+    .tmpl-glass .social-links a:hover { opacity: 1; }

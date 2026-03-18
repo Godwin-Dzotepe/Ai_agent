@@ -1,0 +1,37 @@
+
+    @import url('https://fonts.googleapis.com/css2?family=Bormioli:wght@300;400;500;600;700;800&display=swap');
+    
+    :root {
+        --primary: <?= $data['primary_color'] ?? '#000000' ?>;
+        --secondary: <?= $data['secondary_color'] ?? '#f0f0f0' ?>;
+        --bg: #ffffff;
+        --text: #000000;
+    }
+    
+    .tmpl-monochrome_pro {
+        font-family: 'Bormioli', sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        margin: 0;
+        padding: 0;
+    }
+    
+    .tmpl-monochrome_pro .hero {
+        padding: 100px 5%;
+        text-align: center;
+    }
+    
+    .tmpl-monochrome_pro .hero h1 {
+        font-size: 4rem;
+        margin-bottom: 20px;
+        color: var(--primary);
+    }
+    
+    .tmpl-monochrome_pro .project-card {
+        border: 1px solid rgba(0,0,0,0.1);
+        padding: 20px;
+        border-radius: 12px;
+        margin-bottom: 20px;
+        background: var(--secondary);
+    }
+    

@@ -1,0 +1,50 @@
+
+    @import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Mono:wght@400;600&display=swap');
+    :root { --pink: #ff6b9d; --blue: #4ecdc4; --yellow: #ffe66d; --black: #000; }
+    .tmpl-brutal { font-family: 'IBM Plex Mono', monospace; background: #fff; color: var(--black); margin: 0; padding: 0; }
+    .tmpl-brutal * { box-sizing: border-box; }
+    .tmpl-brutal a { color: inherit; text-decoration: none; }
+    .tmpl-brutal .nav { position: fixed; top: 0; left: 0; right: 0; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; background: var(--yellow); border-bottom: 4px solid var(--black); z-index: 100; }
+    .tmpl-brutal .nav-logo { font-family: 'Archivo Black', sans-serif; font-size: 1.5rem; }
+    .tmpl-brutal .nav-links { display: flex; gap: 0; }
+    .tmpl-brutal .nav-links a { padding: 0.75rem 1.5rem; border: 3px solid var(--black); margin-left: -3px; font-size: 0.8rem; font-weight: 600; text-transform: uppercase; background: #fff; transition: all 0.1s; }
+    .tmpl-brutal .nav-links a:hover { background: var(--pink); transform: translate(-2px, -2px); box-shadow: 4px 4px 0 var(--black); }
+    .tmpl-brutal .hero-chaos { min-height: 100vh; padding: 120px 2rem 4rem; display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: center; background: repeating-linear-gradient(45deg, #fff, #fff 20px, #f0f0f0 20px, #f0f0f0 40px); }
+    .tmpl-brutal .hero-text { }
+    .tmpl-brutal .hero-badge { display: inline-block; background: var(--pink); padding: 0.5rem 1rem; border: 3px solid var(--black); font-size: 0.75rem; font-weight: 600; text-transform: uppercase; transform: rotate(-2deg); margin-bottom: 1.5rem; }
+    .tmpl-brutal .hero-title { font-family: 'Archivo Black', sans-serif; font-size: 5rem; line-height: 0.95; text-transform: uppercase; margin-bottom: 1.5rem; }
+    .tmpl-brutal .hero-title span { background: var(--blue); padding: 0 0.25em; }
+    .tmpl-brutal .hero-desc { font-size: 1.1rem; line-height: 1.6; max-width: 450px; padding: 1.5rem; background: var(--yellow); border: 3px solid var(--black); box-shadow: 6px 6px 0 var(--black); }
+    .tmpl-brutal .hero-image { position: relative; }
+    .tmpl-brutal .hero-image img { width: 100%; height: 500px; object-fit: cover; border: 4px solid var(--black); box-shadow: 12px 12px 0 var(--black); transform: rotate(2deg); }
+    .tmpl-brutal .hero-sticker { position: absolute; top: -20px; right: -10px; background: var(--pink); padding: 1rem 1.5rem; border: 3px solid var(--black); font-family: 'Archivo Black', sans-serif; transform: rotate(12deg); }
+    .tmpl-brutal .work-brutal { padding: 6rem 2rem; background: var(--blue); border-top: 4px solid var(--black); border-bottom: 4px solid var(--black); }
+    .tmpl-brutal .section-header { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 3rem; }
+    .tmpl-brutal .section-title { font-family: 'Archivo Black', sans-serif; font-size: 4rem; text-transform: uppercase; }
+    .tmpl-brutal .section-count { font-size: 6rem; font-family: 'Archivo Black'; opacity: 0.2; }
+    .tmpl-brutal .work-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+    .tmpl-brutal .work-card { background: #fff; border: 4px solid var(--black); padding: 0; transition: all 0.1s; overflow: hidden; }
+    .tmpl-brutal .work-card:hover { transform: translate(-4px, -4px); box-shadow: 8px 8px 0 var(--black); }
+    .tmpl-brutal .work-card img { width: 100%; height: 200px; object-fit: cover; border-bottom: 4px solid var(--black); }
+    .tmpl-brutal .work-card-info { padding: 1.25rem; }
+    .tmpl-brutal .work-card h3 { font-family: 'Archivo Black', sans-serif; font-size: 1.25rem; text-transform: uppercase; margin-bottom: 0.5rem; }
+    .tmpl-brutal .work-card p { font-size: 0.8rem; color: #555; }
+    .tmpl-brutal .work-tag { display: inline-block; background: var(--yellow); padding: 0.25rem 0.75rem; border: 2px solid var(--black); font-size: 0.65rem; font-weight: 600; text-transform: uppercase; margin-top: 0.75rem; }
+    .tmpl-brutal .about-raw { padding: 6rem 2rem; display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+    .tmpl-brutal .about-img img { width: 100%; height: 400px; object-fit: cover; border: 4px solid var(--black); box-shadow: -8px 8px 0 var(--pink); }
+    .tmpl-brutal .about-content h2 { font-family: 'Archivo Black', sans-serif; font-size: 3rem; text-transform: uppercase; margin-bottom: 1.5rem; }
+    .tmpl-brutal .about-content p { font-size: 1rem; line-height: 1.8; margin-bottom: 1.5rem; }
+    .tmpl-brutal .skills-raw { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+    .tmpl-brutal .skill-chip { padding: 0.75rem 1.25rem; border: 3px solid var(--black); font-size: 0.8rem; font-weight: 600; text-transform: uppercase; transition: all 0.1s; }
+    .tmpl-brutal .skill-chip:nth-child(odd) { background: var(--pink); }
+    .tmpl-brutal .skill-chip:nth-child(even) { background: var(--yellow); }
+    .tmpl-brutal .skill-chip:hover { transform: rotate(-3deg) scale(1.05); }
+    .tmpl-brutal .contact-brutal { padding: 6rem 2rem; background: var(--black); color: #fff; text-align: center; }
+    .tmpl-brutal .contact-brutal h2 { font-family: 'Archivo Black', sans-serif; font-size: 5rem; text-transform: uppercase; margin-bottom: 2rem; }
+    .tmpl-brutal .contact-brutal p { font-size: 1rem; color: #888; margin-bottom: 2rem; }
+    .tmpl-brutal .contact-btn { display: inline-block; background: var(--pink); color: var(--black); padding: 1.25rem 3rem; border: 4px solid #fff; font-family: 'Archivo Black', sans-serif; font-size: 1.25rem; text-transform: uppercase; transition: all 0.1s; }
+    .tmpl-brutal .contact-btn:hover { transform: translate(-4px, -4px); box-shadow: 8px 8px 0 var(--yellow); }
+    .tmpl-brutal .footer { padding: 1.5rem 2rem; background: var(--yellow); border-top: 4px solid var(--black); display: flex; justify-content: space-between; align-items: center; font-size: 0.8rem; font-weight: 600; text-transform: uppercase; }
+    .tmpl-brutal .footer-social { display: flex; gap: 1rem; }
+    .tmpl-brutal .footer-social a { width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; border: 3px solid var(--black); background: #fff; transition: all 0.1s; }
+    .tmpl-brutal .footer-social a:hover { background: var(--pink); transform: rotate(-5deg); }
